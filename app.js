@@ -5,7 +5,7 @@ const name = "Momina Salim";
 const age = 21;
 
 app.get("/", (req, res) => {
-  res.send(`<h1>Hello, ${name}!</h1><p>Age: ${age}</p>`);
+  res.send(`<h1>Hello, ${name}!</h1><p>Age: ${age}</p><p>Signup page added</p>`);
 });
 
 app.listen(3000, () => {
